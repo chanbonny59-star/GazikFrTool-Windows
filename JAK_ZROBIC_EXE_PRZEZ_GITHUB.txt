@@ -1,0 +1,25 @@
+JAK ZBUDOWAC GAZIKCLIENT PRZEZ GITHUB
+
+1. Wejdz na https://github.com i zaloguj sie.
+2. Kliknij + -> New repository. Nazwij repozytorium GazikClient i utworz je.
+3. Rozpakuj ZIP projektu i otworz repozytorium na GitHubie.
+4. Wybierz "uploading an existing file" i dodaj cala zawartosc folderu
+   GazikClient-Launcher, lacznie z ukrytym folderem .github.
+   Jesli nie widzisz .github, uzyj GitHub Desktop albo wlacz pokazywanie
+   ukrytych plikow w systemie.
+5. Kliknij Commit changes.
+6. Otworz zakladke Actions. Wybierz "Build GazikClient for Windows".
+7. Poczekaj na zielony znaczek zakonczonego zadania. Otworz jego szczegoly.
+8. Na dole, w sekcji Artifacts, pobierz "GazikClient-Windows".
+   Rozpakuj pobrany ZIP. Powinien zawierac instalator setup.exe i wersje
+   portable .exe, jesli oba cele kompilacji zakoncza sie poprawnie.
+
+Budowanie uruchamia sie automatycznie po wyslaniu zmian do galezi main/master.
+Mozesz tez uruchomic je recznie: Actions -> Build GazikClient for Windows
+-> Run workflow.
+
+Nie musisz instalowac Node.js ani kompilatora na swoim komputerze. Pierwsze
+budowanie moze potrwac kilka minut. Jesli kompilacja sie nie powiedzie,
+otworz nieudany krok w Actions i skopiuj czerwony komunikat bledu.
+
+To buduje aplikacje launchera, a nie dystrybuuje plikow Minecrafta.

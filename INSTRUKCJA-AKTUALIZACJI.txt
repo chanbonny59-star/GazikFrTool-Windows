@@ -1,0 +1,24 @@
+GAZIKCLIENT 1.1.0 — AKTUALIZACJA
+
+WGRANIE NA GITHUB:
+1. Wgraj CAŁĄ zawartość tego folderu do głównego katalogu repozytorium (nadpisz stare pliki).
+2. Upewnij się, że plik workflow znajduje się w .github/workflows/build-windows.yml.
+3. Actions -> Build GazikClient for Windows -> Run workflow.
+4. Pobierz artifact GazikClient-Windows po zielonym wyniku.
+
+NOWE FUNKCJE:
+- Nawigacja Graj / Mody / Resource packi / Wersje / Ustawienia.
+- Dodawanie i usuwanie modów .jar, włączanie i wyłączanie przez zmianę nazwy.
+- Dodawanie resource packów ZIP i shader packów ZIP.
+- Wybór wersji Minecrafta przez wpisanie numeru (np. 1.21.4) oraz Vanilla/Fabric/Forge/NeoForge.
+- Lista wersji, które launcher pobrał do swojego folderu.
+- Otwieranie folderu gry.
+- Dokładniejsze logowanie błędów Microsoft.
+
+WAŻNE:
+- Mod musi być zgodny z wersją Minecrafta i loaderem.
+- Resource packi aktywuje się w ustawieniach Minecrafta.
+- Shader pack wymaga kompatybilnego moda (np. Iris).
+- Pluginy Bukkit/Spigot/Paper są serwerowe; nie instaluje się ich jako modów klienta.
+- Microsoft auth wymaga legalnego Minecraft Java Edition. Offline nie omija autoryzacji serwerów premium.
+- Microsoft login nadal wymaga przetestowania na Windows; nowa wersja zapisuje szczegółowy komunikat błędu do dziennika, jeśli logowanie się nie powiedzie.
